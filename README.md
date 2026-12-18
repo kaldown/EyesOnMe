@@ -12,6 +12,7 @@ Other addons:
 - [LazyProf](https://www.curseforge.com/wow/addons/lazyprof) - Profession leveling optimizer
 - [CraftLib](https://www.curseforge.com/wow/addons/craftlib) - Recipe database
 - [Silencer](https://www.curseforge.com/wow/addons/silencer-whispers) - Whisper gatekeeper
+- [Silencer Forever](https://www.curseforge.com/wow/addons/silencer-forever) - Whisper gatekeeper (Forever)
 - [VendorSniper](https://addons.wago.io/addons/vendorsniper) - Vendor restock sniper
 - [PickMe](https://www.curseforge.com/wow/addons/pickme) - LFG listing browser
 
